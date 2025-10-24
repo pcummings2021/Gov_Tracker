@@ -3,7 +3,8 @@ from clerk import DataScrape as DS
 from datetime import date as dtoday
 from trade import Trade as Trade
 import PyPDF2 #type:ignore
-from io import BytesIO 
+from io import BytesIO
+import json 
 
 class File_Format:
     def check_new_trades(xml_file, tracked_names, date):
@@ -30,15 +31,21 @@ class File_Format:
 class Breakdown:
     def text_breakdown(self, text, person):
         trades_text = self.get_trade_strings(text)
-        trades = []
+        trades = {}
         for trade in trades_text:
             p_date = self.get_purchase_date(trade)           
             f_date = self.get_filing_date(trade)
             if (stock := self.get_stock(trade)) == None: continue
             action = self.get_action(trade)
             amount = self.get_amount(trade)
-            trades.append(t := Trade(person, p_date, f_date, stock, action, amount))
-            t.print_all()
+            trades[p_date] = {
+                "person": person,
+                "stock": stock,
+                "action": action,
+                "amount": amount,
+                "purchase_date": p_date,
+                "filing_date": f_date 
+            }
         return trades   
 
     def remove_chars(self, text):
@@ -94,11 +101,23 @@ xml_file = DS.quick_xml_file()
 tracked_names = ["All"] # "All" used to track every congress man
 date = None # dtoday.today().strftime("%-m/%-d/%Y") # Todays date used if any date wanted use None ("%-m/%-d/%y")
 reports = File_Format.check_new_trades(xml_file, tracked_names, date)
-trades = []
+trades = {}
+i = 0
 for report in reports:
+    if report[0] not in trades.keys():
+        trades[report[0]] = []
     PDF_file = DS.quick_trade_PDF(report)
     PDF_text = File_Format.get_PDF_text(PDF_file)
-    trades += Breakdown().text_breakdown(PDF_text, report[0])
+    trades[report[0]].append(Breakdown().text_breakdown(PDF_text, report[0]))
+    i += 1
+    if i >= 30:  # Limit to 5 reports for processing
+        break
+
+# Write trades list to JSON file
+trades_filename = f"trades.json"
+with open(trades_filename, 'w') as json_file:
+    json.dump(trades, json_file, indent=2)
+print(f"Trades data written to {trades_filename}")
 
 # for trade in trades:
     # trade.print_all()

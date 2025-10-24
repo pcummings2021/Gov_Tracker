@@ -1,0 +1,181 @@
+{
+  "Aderholt": [
+    {}
+  ],
+  "Allen": [
+    {
+      "12/12/2024": {
+        "person": "Allen",
+        "stock": "ROL",
+        "action": "Purchased",
+        "amount": "$15,001 - $50,000",
+        "purchase_date": "12/12/2024",
+        "filing_date": "01/08/2025"
+      }
+    },
+    {
+      "01/17/2025": {
+        "person": "Allen",
+        "stock": "AZO",
+        "action": "Purchased",
+        "amount": "$15,001 - $50,000",
+        "purchase_date": "01/17/2025",
+        "filing_date": "02/04/2025"
+      }
+    },
+    {},
+    {
+      "04/11/2025": {
+        "person": "Allen",
+        "stock": "TMO",
+        "action": "Sold",
+        "amount": "$15,001 - $50,000",
+        "purchase_date": "04/11/2025",
+        "filing_date": "05/07/2025"
+      }
+    },
+    {
+      "05/16/2025": {
+        "person": "Allen",
+        "stock": "TMO",
+        "action": "Sold",
+        "amount": "$15,001 - $50,000",
+        "purchase_date": "05/16/2025",
+        "filing_date": "06/09/2025"
+      }
+    },
+    {
+      "06/20/2025": {
+        "person": "Allen",
+        "stock": "INTU",
+        "action": "Purchased",
+        "amount": "$1,001 - $15,000",
+        "purchase_date": "06/20/2025",
+        "filing_date": "07/03/2025"
+      }
+    },
+    {
+      "07/10/2025": {
+        "person": "Allen",
+        "stock": "SCHW",
+        "action": "Purchased",
+        "amount": "$15,001 - $50,000",
+        "purchase_date": "07/10/2025",
+        "filing_date": "08/07/2025"
+      }
+    },
+    {
+      "08/19/2025": {
+        "person": "Allen",
+        "stock": "ATO",
+        "action": "Purchased",
+        "amount": "$15,001 - $50,000",
+        "purchase_date": "08/19/2025",
+        "filing_date": "09/08/2025"
+      }
+    },
+    {
+      "09/12/2025": {
+        "person": "Allen",
+        "stock": "ACN",
+        "action": "Sold",
+        "amount": "$1,001 - $15,000",
+        "purchase_date": "09/12/2025",
+        "filing_date": "10/02/2025"
+      }
+    }
+  ],
+  "Auchincloss": [
+    {
+      "02/18/2025": {
+        "person": "Auchincloss",
+        "stock": "STT",
+        "action": "Sold",
+        "amount": "$15,001 - $50,000",
+        "purchase_date": "02/18/2025",
+        "filing_date": "02/19/2025"
+      }
+    },
+    {
+      "05/16/2025": {
+        "person": "Auchincloss",
+        "stock": "STT",
+        "action": "Sold",
+        "amount": "$15,001 - $50,000",
+        "purchase_date": "05/16/2025",
+        "filing_date": "05/20/2025"
+      }
+    },
+    {
+      "08/18/2025": {
+        "person": "Auchincloss",
+        "stock": "STT",
+        "action": "Sold",
+        "amount": "$15,001 - $50,000",
+        "purchase_date": "08/18/2025",
+        "filing_date": "08/18/2025"
+      }
+    }
+  ],
+  "Bentz": [
+    {
+      "06/06/2025": {
+        "person": "Bentz",
+        "stock": "PG",
+        "action": "Purchased",
+        "amount": "$1,001 - $15,000",
+        "purchase_date": "06/06/2025",
+        "filing_date": "07/01/2025"
+      }
+    }
+  ],
+  "Beyer": [
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "Biggs": [
+    {
+      "03/18/2025": {
+        "person": "Biggs",
+        "stock": "VALE",
+        "action": "Sold",
+        "amount": "$1,001 - $15,000",
+        "purchase_date": "03/18/2025",
+        "filing_date": "08/11/2025"
+      },
+      "03/19/2025": {
+        "person": "Biggs",
+        "stock": "UPS",
+        "action": "Sold",
+        "amount": "$1,001 - $15,000",
+        "purchase_date": "03/19/2025",
+        "filing_date": "08/11/2025"
+      },
+      "07/09/2025": {
+        "person": "Biggs",
+        "stock": "IBIT",
+        "action": "Purchased",
+        "amount": "$100,001 - $250,000",
+        "purchase_date": "07/09/2025",
+        "filing_date": "08/20/2025"
+      }
+    }
+  ],
+  "Bilirakis": [
+    {}
+  ],
+  "Bresnahan": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ]
+}
